@@ -1,0 +1,12 @@
+.claude/
+.pytest_cache/
+context_engine/
+docs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated demo data
+data/

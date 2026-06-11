@@ -1,0 +1,106 @@
+[
+  {
+    "id": "gm-em-001",
+    "threadId": "gm-th-101",
+    "internalDate": "1780496520000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Tom Reyes <tom.reyes@heliosgrid.com>"},
+        {"name": "To", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "Subject", "value": "Mobile rollout update"},
+        {"name": "Date", "value": "Wed, 3 Jun 2026 14:22:00 +0000"}
+      ],
+      "body": {
+        "data": "Hi Priya,\n\nQuick update - the mobile workforce rollout to the remaining field crews finished last week. Techs are picking it up faster than I expected, dispatch confirmations are way quicker now. Good stuff.\n\nThanks,\nTom\n\n--\nTom Reyes\nField Operations Manager\nHelios Grid Energy\n(512) 555-0148"
+      }
+    },
+    "snippet": "Hi Priya, Quick update - the mobile workforce rollout to the remaining field crews finished last week..."
+  },
+  {
+    "id": "gm-em-002",
+    "threadId": "gm-th-102",
+    "internalDate": "1780563900000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Maria Chen <maria.chen@heliosgrid.com>"},
+        {"name": "To", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "Cc", "value": "Sandra Liu <sandra.liu@heliosgrid.com>"},
+        {"name": "Subject", "value": "RE: Compliance reporting status"},
+        {"name": "Date", "value": "Thu, 4 Jun 2026 09:05:00 +0000"}
+      ],
+      "body": {
+        "data": "Priya,\n\nFollowing up again on this - we have our monthly regulatory filing due at the end of this month and the compliance reporting module still isn't producing what we need. Sandra's team has been doing this manually for three months now and it's becoming a real burden on her team.\n\nCan we get a firm date on when this will be configured? This was supposed to be live at go-live.\n\nThanks,\nMaria\n\n> On Jun 1, 2026, at 4:30 PM, Maria Chen wrote:\n> Priya - checking in on the compliance reporting setup. Any update?\n>\n> > On May 20, 2026, at 11:10 AM, Maria Chen wrote:\n> > Hi team, wanted to flag that we still haven't seen the compliance reporting module configured. Sandra mentioned it's still pending on the Fieldora side.\n\n--\nMaria Chen\nVP Operations\nHelios Grid Energy"
+      }
+    },
+    "snippet": "Priya, Following up again on this - we have our monthly regulatory filing due at the end of this month..."
+  },
+  {
+    "id": "gm-em-003",
+    "threadId": "gm-th-103",
+    "internalDate": "1780659600000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "To", "value": "Maria Chen <maria.chen@heliosgrid.com>"},
+        {"name": "Subject", "value": "RE: QBR scheduling"},
+        {"name": "Date", "value": "Fri, 5 Jun 2026 11:40:00 +0000"}
+      ],
+      "body": {
+        "data": "Hi Maria,\n\nDoes Thursday the 18th at 10am work for the QBR? I can also do Friday afternoon if that's easier for your team.\n\nBest,\nPriya\n\n--\nPriya Nair\nCustomer Success Manager\nFieldora"
+      }
+    },
+    "snippet": "Hi Maria, Does Thursday the 18th at 10am work for the QBR?..."
+  },
+  {
+    "id": "gm-em-004",
+    "threadId": "gm-th-104",
+    "internalDate": "1780762680000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Sandra Liu <sandra.liu@heliosgrid.com>"},
+        {"name": "To", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "Subject", "value": "Data sync issue - getting worse"},
+        {"name": "Date", "value": "Sat, 6 Jun 2026 16:18:00 +0000"}
+      ],
+      "body": {
+        "data": "Hi Priya,\n\nWanted to flag that the ERP data sync issue we reported last month has actually gotten worse - we're now seeing sync failures almost daily instead of a couple times a week. Our crew assignment data is out of date in Fieldora by the time techs check their schedules in the morning.\n\nThe support ticket (#FG-4471) has been open since April 10th. Can someone from engineering give us a real update? This is starting to affect dispatch accuracy.\n\nThanks,\nSandra\n\n--\nSandra Liu\nIT Systems Administrator\nHelios Grid Energy"
+      }
+    },
+    "snippet": "Hi Priya, Wanted to flag that the ERP data sync issue we reported last month has actually gotten worse..."
+  },
+  {
+    "id": "gm-em-005",
+    "threadId": "gm-th-105",
+    "internalDate": "1780765320000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "To", "value": "CS Team <cs-team@fieldora.com>"},
+        {"name": "Subject", "value": "FW: June Industry Digest: Field Service Trends"},
+        {"name": "Date", "value": "Sat, 6 Jun 2026 17:02:00 +0000"}
+      ],
+      "body": {
+        "data": "FYI team - good read on field service trends this quarter, worth a skim.\n\n---------- Forwarded message ----------\nFrom: Fieldora Marketing <newsletter@fieldora.com>\nSubject: June Industry Digest: Field Service Trends\n\nThis month's digest covers trends in predictive maintenance, workforce automation, and more...\n[content truncated]\n\n--\nPriya Nair\nCustomer Success Manager\nFieldora"
+      }
+    },
+    "snippet": "FYI team - good read on field service trends this quarter, worth a skim..."
+  },
+  {
+    "id": "gm-em-006",
+    "threadId": "gm-th-102",
+    "internalDate": "1781086500000",
+    "payload": {
+      "headers": [
+        {"name": "From", "value": "Sandra Liu <sandra.liu@heliosgrid.com>"},
+        {"name": "To", "value": "Priya Nair <priya.nair@fieldora.com>"},
+        {"name": "Cc", "value": "Maria Chen <maria.chen@heliosgrid.com>"},
+        {"name": "Subject", "value": "RE: Compliance reporting status - configured!"},
+        {"name": "Date", "value": "Wed, 10 Jun 2026 10:15:00 +0000"}
+      ],
+      "body": {
+        "data": "Hi Priya,\n\nGood news - the compliance reporting module has been configured and we ran our first automated monthly regulatory filing this morning without any issues. Huge relief for my team after months of doing this manually.\n\nThanks for getting this pushed through.\n\nBest,\nSandra\n\n--\nSandra Liu\nIT Systems Administrator\nHelios Grid Energy"
+      }
+    },
+    "snippet": "Hi Priya, Good news - the compliance reporting module has been configured and we ran our first automated monthly regulatory filing this morning..."
+  }
+]

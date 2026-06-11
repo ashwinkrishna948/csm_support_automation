@@ -1,0 +1,5 @@
+{
+  "C_CSTEAM": {"name": "cs-team-internal", "is_private": true},
+  "C_HELIOS": {"name": "helios-grid-support", "is_private": false},
+  "C_ENGSUPPORT": {"name": "eng-support", "is_private": true}
+}

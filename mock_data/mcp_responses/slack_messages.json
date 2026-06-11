@@ -1,0 +1,37 @@
+[
+  {
+    "type": "message",
+    "user": "U_PRIYA",
+    "channel": "C_CSTEAM",
+    "ts": "1780565460.000000",
+    "text": "team - Helios Grid (Maria Chen, VP Ops) is escalating again on the compliance reporting module. Their monthly regulatory filing deadline is end of month and they're still doing it manually. This has come up 3x now. Can someone from eng give me a real ETA on OI-1 today? :pray:"
+  },
+  {
+    "type": "message",
+    "user": "U_TOM",
+    "channel": "C_HELIOS",
+    "ts": "1780499400.000000",
+    "text": "Wanted to share - mobile app rollout to the rest of our field crews wrapped up last week and the feedback's been great so far. Dispatch confirmations are noticeably faster. Nice work all around 🙌"
+  },
+  {
+    "type": "message",
+    "user": "U_JORDAN",
+    "channel": "C_CSTEAM",
+    "ts": "1780667100.000000",
+    "text": "reminder the office summer party is next Friday, sign up for the potluck sheet if you haven't yet 🎉"
+  },
+  {
+    "type": "message",
+    "user": "U_DEVRAJ",
+    "channel": "C_ENGSUPPORT",
+    "ts": "1780827720.000000",
+    "text": "re: ticket FG-4471 (Helios ERP sync) - took a look, the sync job is timing out on their end due to a payload size increase from a recent ERP update on their side. We're working on a patch to handle larger payloads but it'll take another ~2 weeks to ship. Recommend setting expectations with the customer."
+  },
+  {
+    "type": "message",
+    "user": "U_DEVRAJ",
+    "channel": "C_ENGSUPPORT",
+    "ts": "1781101800.000000",
+    "text": "update on FG-4471 - we shipped the ERP data sync patch today, it now handles the larger payload sizes from Helios's ERP update correctly. This should resolve the data sync delays they've been seeing between Helios ERP and the Fieldora platform. Closing this out."
+  }
+]

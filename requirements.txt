@@ -1,0 +1,8 @@
+anthropic==0.109.1
+duckdb==1.5.3
+streamlit==1.58.0
+pytest==9.0.3
+
+# Used by docs/build_pdfs.py to render the deliverable docs to PDF
+markdown==3.10.2
+xhtml2pdf==0.2.17

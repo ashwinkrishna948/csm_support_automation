@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pl-001",
+    "timestamp": "2026-06-08T03:00:00",
+    "participants": [],
+    "content": "module_usage_report: compliance_reporting had 0 active users in the trailing 30 days (licensed since go-live, 2026-03-27).",
+    "metadata": {"event_type": "module_usage", "module": "compliance_reporting", "active_users_30d": 0}
+  },
+  {
+    "id": "pl-002",
+    "timestamp": "2026-06-08T03:00:00",
+    "participants": [],
+    "content": "module_usage_report: mobile_workforce had 45 active users in the trailing 30 days, up from 22 the prior period.",
+    "metadata": {"event_type": "module_usage", "module": "mobile_workforce", "active_users_30d": 45, "active_users_prev_30d": 22}
+  },
+  {
+    "id": "pl-003",
+    "timestamp": "2026-06-08T03:00:00",
+    "participants": [],
+    "content": "module_usage_report: analytics_dashboard had 0 active users since go-live (2026-03-27).",
+    "metadata": {"event_type": "module_usage", "module": "analytics_dashboard", "active_users_30d": 0}
+  },
+  {
+    "id": "pl-004",
+    "timestamp": "2026-06-08T03:00:00",
+    "participants": ["sandra.liu@heliosgrid.com"],
+    "content": "login_frequency_report: sandra.liu@heliosgrid.com logged into the platform weekly through mid-May, but has had 0 logins in the past 3 weeks.",
+    "metadata": {"event_type": "login_frequency", "user": "sandra.liu@heliosgrid.com", "logins_last_3w": 0, "prior_pattern": "weekly"}
+  },
+  {
+    "id": "pl-005",
+    "timestamp": "2026-06-11T03:00:00",
+    "participants": [],
+    "content": "module_usage_report: compliance_reporting had 12 active users in the trailing 30 days, up from 0 the prior period.",
+    "metadata": {"event_type": "module_usage", "module": "compliance_reporting", "active_users_30d": 12, "active_users_prev_30d": 0}
+  },
+  {
+    "id": "pl-006",
+    "timestamp": "2026-06-11T03:00:00",
+    "participants": ["sandra.liu@heliosgrid.com"],
+    "content": "login_frequency_report: sandra.liu@heliosgrid.com logged into the platform 4 times this week, re-engaging after 3 weeks of 0 logins.",
+    "metadata": {"event_type": "login_frequency", "user": "sandra.liu@heliosgrid.com", "logins_last_3w": 4, "prior_pattern": "weekly"}
+  }
+]

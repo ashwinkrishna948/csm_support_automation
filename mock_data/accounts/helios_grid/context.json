@@ -1,0 +1,41 @@
+{
+  "account_id": "helios_grid",
+  "account_name": "Helios Grid Energy",
+  "tier": "tier_1",
+  "csm_owner": "Priya Nair",
+  "go_live_date": "2026-03-27",
+  "modules_licensed": ["scheduling", "compliance_reporting", "mobile_workforce", "analytics_dashboard"],
+  "modules_adopted": ["scheduling", "mobile_workforce"],
+  "stakeholders": [
+    {"name": "Maria Chen", "role": "VP Operations (Executive Sponsor)", "email": "maria.chen@heliosgrid.com"},
+    {"name": "Tom Reyes", "role": "Field Ops Manager (Champion)", "email": "tom.reyes@heliosgrid.com"},
+    {"name": "Sandra Liu", "role": "IT Admin (Technical Contact)", "email": "sandra.liu@heliosgrid.com"}
+  ],
+  "success_criteria": [
+    "Reduce technician dispatch time by 30% within 90 days of go-live",
+    "All field crews onboarded to Mobile Workforce app within 60 days of go-live",
+    "Compliance reporting automated for monthly regulatory filings"
+  ],
+  "known_risks": [
+    "Compliance Reporting module not yet configured; monthly regulatory filings still being done manually",
+    "IT admin flagged ERP data sync delays in week 4 post go-live"
+  ],
+  "open_items": [
+    {
+      "id": "OI-1",
+      "description": "Configure Compliance Reporting module for monthly regulatory filing",
+      "status": "open",
+      "owner": "Sandra Liu (Helios IT)",
+      "raised_date": "2026-04-15"
+    },
+    {
+      "id": "OI-2",
+      "description": "Resolve data sync delay between Helios ERP and Fieldora platform",
+      "status": "in_progress",
+      "owner": "Fieldora Support Engineering",
+      "raised_date": "2026-04-10"
+    }
+  ],
+  "version": 1,
+  "last_updated": "2026-04-20"
+}
